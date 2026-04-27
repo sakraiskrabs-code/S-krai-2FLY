@@ -1,0 +1,25 @@
+{
+  "name": "sakrai-2fly",
+  "version": "1.0.0",
+  "description": "Sakrai✰ x 2Fly - Streetwear E-commerce Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "dev": "python -m http.server 8000"
+  },
+  "keywords": [
+    "streetwear",
+    "fashion",
+    "ecommerce",
+    "preorder",
+    "sakrai",
+    "2fly"
+  ],
+  "author": "Sakrai✰ x 2Fly",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sakraiskrabs-code/S-krai-2FLY.git"
+  },
+  "homepage": "https://github.com/sakraiskrabs-code/S-krai-2FLY#readme"
+}

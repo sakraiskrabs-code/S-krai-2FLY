@@ -1,0 +1,332 @@
+/* ============================================
+   SAKRAI✰ x 2FLY - Responsive Styles
+   Mobile First Approach
+   ============================================ */
+
+/* ============================================
+   Mobile Devices (320px - 640px)
+   ============================================ */
+
+@media (max-width: 640px) {
+  /* Header & Navigation */
+  .header-container {
+    padding: 15px;
+  }
+
+  .logo h1 {
+    font-size: 18px;
+    letter-spacing: 1px;
+  }
+
+  .nav {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #000;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .nav.active {
+    max-height: 200px;
+    border-bottom: 1px solid #333;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid #333;
+    font-size: 12px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 60px 20px;
+    min-height: 400px;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .hero p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .cta-button {
+    padding: 12px 30px;
+    font-size: 14px;
+  }
+
+  /* Products Section */
+  .products-section {
+    padding: 40px 15px;
+  }
+
+  .section-header h2 {
+    font-size: 24px;
+  }
+
+  .section-header p {
+    font-size: 14px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .product-card {
+    border: none;
+    background-color: transparent;
+  }
+
+  .product-image {
+    aspect-ratio: 1;
+  }
+
+  .product-info {
+    background-color: #1a1a1a;
+    padding: 15px;
+  }
+
+  .product-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .product-description {
+    font-size: 12px;
+    margin-bottom: 10px;
+  }
+
+  .product-details {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  .price {
+    font-size: 18px;
+  }
+
+  .preorder-btn {
+    padding: 10px 15px;
+    font-size: 12px;
+  }
+
+  /* Preorder Section */
+  .preorder-section {
+    padding: 40px 15px;
+  }
+
+  .preorder-content h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .step-number {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  /* Footer */
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-section h3 {
+    font-size: 14px;
+  }
+
+  .footer-section p,
+  .footer-section a {
+    font-size: 12px;
+  }
+}
+
+/* ============================================
+   Tablet Devices (641px - 1024px)
+   ============================================ */
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  /* Header & Navigation */
+  .header-container {
+    padding: 18px;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+  /* Hero Section */
+  .hero {
+    padding: 90px 30px;
+  }
+
+  .hero h2 {
+    font-size: 36px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  /* Products Section */
+  .products-section {
+    padding: 60px 30px;
+  }
+
+  .section-header h2 {
+    font-size: 32px;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  /* Preorder Section */
+  .preorder-section {
+    padding: 60px 30px;
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Footer */
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* ============================================
+   Desktop Devices (1025px and above)
+   ============================================ */
+
+@media (min-width: 1025px) {
+  /* Hamburger hidden on desktop */
+  .hamburger {
+    display: none;
+  }
+
+  /* Products grid */
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Steps grid */
+  .steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Footer grid */
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================
+   Large Desktop (1400px and above)
+   ============================================ */
+
+@media (min-width: 1400px) {
+  .products-section,
+  .preorder-content {
+    max-width: 1400px;
+  }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  .header,
+  .hero,
+  .footer,
+  .preorder-btn,
+  .hamburger {
+    display: none;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================
+   High DPI / Retina Displays
+   ============================================ */
+
+@media (min-device-pixel-ratio: 2),
+       (min-resolution: 192dpi) {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ============================================
+   Reduced Motion for Accessibility
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ============================================
+   Dark Mode Support
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+  /* Already using dark theme by default */
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --primary-color: #000;
+    --secondary-color: #fff;
+    --accent-color: #f0f0f0;
+    --text-light: #666;
+    --text-dark: #fff;
+    --border-color: #ccc;
+    --hover-color: #333;
+  }
+
+  body {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+  }
+}
